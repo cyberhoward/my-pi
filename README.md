@@ -64,6 +64,7 @@ Tools for coding workflows. Only load these in engineering projects.
 | **code-ast/** | Extension | TypeScript-aware code intelligence. Tools: `ast_references`, `ast_rename`, `ast_symbols` |
 | **agents/** | Agents | Subagent definitions: `scout` for reconnaissance, `planner` and `reviewer` for planning and review, `worker` and `remover` for implementation, and `tooling-researcher` for research. Agent frontmatter defines model and effort pins. |
 | **superpowers/** | Skills | Brainstorming, TDD, systematic debugging, code review, git worktrees, planning, and more — from [superpowers](https://github.com/obra/superpowers) |
+| **[herdr-ios-development/](engineering/skills/herdr-ios-development/SKILL.md)** | Skill | iOS walkthroughs in Herdr, device-only screenshots, and blank-panel diagnosis |
 
 ### `personal/` — Non-engineering workflows
 
